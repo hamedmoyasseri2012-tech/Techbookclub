@@ -156,6 +156,7 @@ h1.text {
 .part7 {
   display: flex;
   flex-direction: column;
+  padding: 80px;
 }
 .text6 {
   text-align: center;
@@ -165,11 +166,73 @@ h1.text {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  letter-spacing: -1;
+  line-height: 110%;
+  max-width: 286px;
+  width: 100%;
+  border: 1px solid #e6e1df;
+  border-radius: 8px;
+  box-sizing: border-box;
+  height: fit-content;
 }
 .part8 {
   display: flex;
   flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  padding: 50px;
+}
+
+/* part9 */
+.part9 {
+  display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 80 px;
+  padding: 100px;
+}
+
+.list5 {
+  list-style: none;
+  display: flex;
+}
+.paragraph2 {
+  letter-spacing: -1;
+  font-size: 50px;
+  text-align: center;
+  line-height: 110%;
+  font-weight: 600px;
+}
+
+/* part10 */
+.part10 {
+  background-color: #062630;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: fit-content;
+  border: 16px 16px;
+  border-radius: 12px;
+  padding: 100px;
+}
+.button1 {
+  border-radius: 12px;
+  display: flex;
+  padding: 40px;
+  background-color: #062630;
+  width: 100%;
+  justify-content: center;
+}
+.s5 {
+  display: flex;
+  flex-direction: row;
+  text-align: center;
+  list-style: none;
+}
+.list8 {
+  display: flex;
+  flex-direction: row;
 }
